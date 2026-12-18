@@ -449,7 +449,7 @@
       ctx.fillStyle = '#101010';
       ctx.font = '900 24px ' + FONT;
       ctx.textAlign = 'left';
-      ctx.fillText('GROUND RULES', pad + 20, pad + 36);
+      ctx.fillText('RULES', pad + 20, pad + 36);
 
       ctx.font = '600 20px ' + FONT;
       wrappedRuleLines.forEach(function (line, idx) {
