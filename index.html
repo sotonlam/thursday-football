@@ -15,11 +15,30 @@
 <body>
   <div class="wrap">
     <h1>THURSDAY FOOTBALL</h1>
-    <p class="sub">Paste your list of names, then press Draw. Teams: Pink, White, Black.</p>
+    <p class="sub" id="subtitle">Paste your list of names, then press Draw. Teams: Pink, White, Black.</p>
 
     <div class="input">
+      <div class="controls-grid">
+        <div class="field">
+          <label for="teamCount">Number of teams</label>
+          <input id="teamCount" type="number" min="2" max="12" value="3">
+        </div>
+      </div>
+
+      <div id="customTeamsWrap" class="custom-teams-wrap" hidden>
+        <div class="custom-teams-title">Custom teams (5+)</div>
+        <div id="customTeamsList" class="custom-teams-list"></div>
+      </div>
+
       <label for="names">Names (one per line, or separated by commas)</label>
       <textarea id="names" placeholder="Dara&#10;Vakhim&#10;Samuel&#10;Rotana&#10;…"></textarea>
+
+      <label for="rules" class="rules-label">Ground rules (shown at the top of the exported PNG)</label>
+      <textarea id="rules" class="rules-box">1. Wear your color.
+2. Come on time.
+3. No boom.
+4. Dont forget to pay after the match.</textarea>
+
       <div class="bar">
         <span class="count" id="count">0 names</span>
         <button class="ghost" id="clear" type="button">Clear</button>
